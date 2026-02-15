@@ -51,7 +51,6 @@ If the button shows "Homecastr not configured", the toast will include a reminde
 ## 🔗 Links
 
 *   **Live App:** [houston-price-prediction.vercel.app](https://houston-price-prediction.vercel.app)
-*   **GitHub:** [dhardestylewis/v0-properlytic-8v](https://github.com/dhardestylewis/v0-properlytic-8v)
 
 ---
 *Submitted for the Columbia st. Valentine's Iterate Hackathon 14th Feb 2026*
