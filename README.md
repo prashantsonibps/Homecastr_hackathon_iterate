@@ -1,11 +1,11 @@
-# Properlytic
+# Homecastr
 
 **Property-Level Home Price Forecasting & Risk Intelligence**
 
-![Properlytic Banner](https://img.shields.io/badge/Status-Active-success)
+![Homecastr Banner](https://img.shields.io/badge/Status-Active-success)
 [![Deployed on Vercel](https://img.shields.io/badge/Deployed%20on-Vercel-black?style=for-the-badge&logo=vercel)](https://houston-price-prediction.vercel.app)
 
-Properlytic is an API-first forecasting platform that brings institutional-grade risk intelligence to the residential real estate market. Instead of a single point estimate, we provide time-stamped, probabilistic forecasts with confidence bands and scenario views, empowering buyers, sellers, and homeowners to make data-driven decisions.
+Homecastr is an API-first forecasting platform that brings institutional-grade risk intelligence to the residential real estate market. Instead of a single point estimate, we provide time-stamped, probabilistic forecasts with confidence bands and scenario views, empowering buyers, sellers, and homeowners to make data-driven decisions.
 
 ## 🚀 The Vision
 
@@ -23,15 +23,11 @@ Our long-term vision is to become the national decision layer for residential re
 
 ## 🛠️ Technology
 
-Properlytic ingests public records, retrains frequently, and delivers fast, interpretable forecasts at parcel scale.
+Homecastr ingests public records, retrains frequently, and delivers fast, interpretable forecasts at parcel scale.
 
 *   **Live Demo:** [houston-price-prediction.vercel.app](https://houston-price-prediction.vercel.app) (Houston Pilot)
 *   **Wedge Market:** New York City (High heterogeneity & regime shifts)
 *   **Stack:** Python, Next.js, GCP (Compute/Data)
-
-## 👥 Team
-
-*   **Daniel Hardesty Lewis** (Founder/CEO-CTO): Leads modeling, data engineering, and product.
 
 ## 📈 Market & Validation
 
@@ -58,4 +54,4 @@ If the button shows "Homecastr not configured", the toast will include a reminde
 *   **GitHub:** [dhardestylewis/v0-properlytic-8v](https://github.com/dhardestylewis/v0-properlytic-8v)
 
 ---
-*Submitted for the Columbia Venture Competition 2026*
+*Submitted for the Columbia st. Valentine's Iterate Hackathon 14th Feb 2026*
